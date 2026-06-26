@@ -2,6 +2,13 @@
 
 An intelligent web application that helps developers quickly identify, understand, and fix coding errors using AI-powered analysis. This tool uses advanced language models to provide detailed explanations, root cause analysis, and step-by-step solutions for various coding issues.
 
+## 🎥 Demo
+
+<p align="center">
+  <img src="./assets/demo.gif" alt="PDF AI Assistant Demo" width="900">
+</p>
+
+
 ## Features
 
 - **Intelligent Error Analysis**: Paste error messages, stack traces, or code snippets and get instant AI-powered explanations
